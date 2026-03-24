@@ -7,4 +7,4 @@ This package has two functions: one converts .webm files to .mp4, and the other 
 
 **build : 1. Move to this package directory, 2. bash build.sh**
 
-**run : ./video_tool_qt**
+**run : ./video_tool_qt** (terminal version : ./video_tool)
